@@ -4,6 +4,7 @@ from this account's real contribution + language data, plus an ASCII-art
 rendering of the account's real avatar. Run locally with GH_TOKEN set (or
 via `gh auth token`), or in CI with GITHUB_TOKEN."""
 
+import utils.session
 import io
 import json
 import os
